@@ -1,0 +1,36 @@
+{
+  "GradientBoosting": {
+    "best_params": {
+      "subsample": 0.8,
+      "n_estimators": 200,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "mse": 0.4522721949519774,
+    "r2": 0.16701674062471672,
+    "mae": 0.5422016751094176,
+    "rmse": 0.6725118548783935
+  },
+  "RandomForest": {
+    "best_params": {
+      "n_estimators": 500,
+      "min_samples_split": 10,
+      "max_features": "sqrt",
+      "max_depth": null
+    },
+    "mse": 0.4489259691002194,
+    "r2": 0.17317973306094014,
+    "mae": 0.5423059539224606,
+    "rmse": 0.6700193796452603
+  },
+  "Ridge": {
+    "best_params": {
+      "solver": "auto",
+      "alpha": 10
+    },
+    "mse": 0.47010939372950306,
+    "r2": 0.13416464814221118,
+    "mae": 0.5542732662870943,
+    "rmse": 0.6856452389753049
+  }
+}
